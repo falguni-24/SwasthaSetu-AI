@@ -5,10 +5,21 @@ import { SAFETY_DISCLAIMER } from './types';
 
 export function getAllowedOrigins(): string[] {
   const raw = process.env.ALLOWED_ORIGINS ?? 'http://localhost:5173';
-  return raw
+  const origins = raw
     .split(',')
     .map((s) => s.trim())
     .filter((s) => s.length > 0 && s !== '*');
+
+  if (process.env.VERCEL === '1') {
+    for (const host of [
+      process.env.VERCEL_URL,
+      process.env.VERCEL_BRANCH_URL,
+      process.env.VERCEL_PROJECT_PRODUCTION_URL,
+    ]) {
+      if (host) origins.push(`https://${host}`);
+    }
+  }
+  return origins;
 }
 
 export function resolveCorsOrigin(requestOrigin?: string): string {

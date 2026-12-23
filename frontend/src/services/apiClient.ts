@@ -58,8 +58,19 @@ export const DEMO_PERSONAS: DemoPersona[] = [
   },
 ];
 
-const API_BASE_URL =
-  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? 'http://127.0.0.1:3001';
+function resolveApiBaseUrl(): string {
+  const configured = import.meta.env.VITE_API_BASE_URL as string | undefined;
+  if (configured) return configured;
+  if (typeof window !== 'undefined') {
+    const { hostname } = window.location;
+    if (hostname !== 'localhost' && hostname !== '127.0.0.1') {
+      return '/api';
+    }
+  }
+  return 'http://127.0.0.1:3001';
+}
+
+const API_BASE_URL = resolveApiBaseUrl();
 const USER_POOL_ID =
   (import.meta.env.VITE_COGNITO_USER_POOL_ID as string | undefined) ?? '';
 const CLIENT_ID =

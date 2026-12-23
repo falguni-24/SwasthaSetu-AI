@@ -171,7 +171,8 @@ export async function handler(
       let uploadUrl: string;
       if (process.env.LOCAL_DEMO_MODE === 'true') {
         const localApiBase =
-          process.env.LOCAL_API_BASE_URL ?? 'http://127.0.0.1:3001';
+          process.env.LOCAL_API_BASE_URL ??
+          (process.env.VERCEL === '1' ? '/api' : 'http://127.0.0.1:3001');
         uploadUrl = `${localApiBase}/local-upload/${summaryId}`;
       } else {
         const s3 = new S3Client({});
