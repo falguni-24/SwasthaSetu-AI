@@ -1,0 +1,20 @@
+SYNTHETIC DEMO RECORD - NO REAL PATIENT DATA
+GRAMIN DISTRICT HOSPITAL - DISCHARGE SUMMARY
+Patient Name: Tukaram Shinde (Synthetic Demo) | Age/Sex: 71 / Male | MRN: DEMO-MRN-1003
+Admission Date: 2026-12-17 | Discharge Date: 2026-12-21
+Diagnosis: Acute Exacerbation of COPD, Mild Community-Acquired Pneumonia
+
+Hospital Course:
+Managed with nebulized bronchodilators, oxygen supplementation, oral antibiotics, and short steroid taper. Oxygen saturation stabilized at 96% on room air at discharge.
+
+Medications on Discharge:
+1. Tab Azithromycin 500 mg - 1 tablet once daily after lunch for 3 days (Afternoon)
+2. Tab Prednisolone 20 mg - 1 tablet once daily after breakfast for 5 days (Morning)
+3. Cap Tiotropium Rotacap 18 mcg - Inhale 1 capsule once daily every morning via Rotahaler (Morning)
+4. Tab Doxofylline 400 mg - 1 tablet once daily at bedtime (Night)
+
+Diet: Warm, protein-rich soft food and adequate lukewarm water. Avoid cold drinks and curd at night.
+Activity: Strict smoking and chulha smoke avoidance; practice pursed-lip breathing exercises twice daily.
+Warning Signs: Severe breathlessness, bluish lips, high fever, or confusion - call doctor immediately.
+Follow-up: Pulmonology OPD on 2026-12-26 at 09:30 AM. Bring inhaler device for technique check.
+

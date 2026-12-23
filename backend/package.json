@@ -1,0 +1,41 @@
+{
+  "name": "@dischargesathi/backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "local": "tsx local-server/server.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.714.0",
+    "@aws-sdk/client-cloudwatch": "^3.714.0",
+    "@aws-sdk/client-comprehendmedical": "^3.714.0",
+    "@aws-sdk/client-dynamodb": "^3.714.0",
+    "@aws-sdk/client-eventbridge": "^3.714.0",
+    "@aws-sdk/client-healthlake": "^3.714.0",
+    "@aws-sdk/client-polly": "^3.714.0",
+    "@aws-sdk/client-quicksight": "^3.714.0",
+    "@aws-sdk/client-s3": "^3.714.0",
+    "@aws-sdk/client-scheduler": "^3.714.0",
+    "@aws-sdk/client-ses": "^3.714.0",
+    "@aws-sdk/client-sfn": "^3.714.0",
+    "@aws-sdk/client-sns": "^3.714.0",
+    "@aws-sdk/client-sqs": "^3.714.0",
+    "@aws-sdk/client-textract": "^3.714.0",
+    "@aws-sdk/client-translate": "^3.714.0",
+    "@aws-sdk/credential-provider-node": "^3.714.0",
+    "@aws-sdk/lib-dynamodb": "^3.714.0",
+    "@aws-sdk/s3-request-presigner": "^3.714.0",
+    "@smithy/protocol-http": "^5.0.0",
+    "@smithy/signature-v4": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^20.17.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
+

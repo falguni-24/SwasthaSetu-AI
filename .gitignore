@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+cdk.out/
+.env
+.env.local
+*.log
+.DS_Store
+coverage/
+frontend.zip
+.cdk.staging/
+

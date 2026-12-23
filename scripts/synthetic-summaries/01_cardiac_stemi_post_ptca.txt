@@ -1,0 +1,20 @@
+SYNTHETIC DEMO RECORD - NO REAL PATIENT DATA
+CITY CARE MULTI-SPECIALITY HOSPITAL, PUNE - DISCHARGE SUMMARY
+Patient Name: Ramesh Kulkarni (Synthetic Demo) | Age/Sex: 68 / Male | MRN: DEMO-MRN-1001
+Admission Date: 2026-12-16 | Discharge Date: 2026-12-21
+Diagnosis: Acute Anterior Wall STEMI (Post-PTCA to LAD), Essential Hypertension
+
+Hospital Course:
+Patient presented with acute chest pain and underwent successful primary PTCA with drug-eluting stent to proximal LAD. Post-procedure recovery was uneventful with stable hemodynamics.
+
+Medications on Discharge:
+1. Tab Aspirin 75 mg - 1 tablet once daily after breakfast (Morning)
+2. Tab Clopidogrel 75 mg - 1 tablet once daily after lunch (Afternoon)
+3. Tab Atorvastatin 40 mg - 1 tablet once daily at bedtime (Night)
+4. Tab Metoprolol Succinate 25 mg - 1 tablet once daily in the morning
+
+Diet: Low salt (< 5 g/day), low saturated fat heart-healthy diet. Avoid pickles, papad, and fried snacks.
+Activity: Gentle 15-minute indoor walking after 1 week. Avoid lifting weights > 3 kg or climbing steep stairs for 4 weeks.
+Warning Signs: Chest pain, shortness of breath, dizziness, or black stools - call doctor immediately.
+Follow-up: Cardiology OPD on 2026-12-28 at 10:30 AM with Dr. Anjali Deshmukh.
+

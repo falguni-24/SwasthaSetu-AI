@@ -1,0 +1,44 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1496 >> stream
+BT
+/F1 10 Tf
+40 760 Td
+14 TL
+(SYNTHETIC DEMO RECORD - NO REAL PATIENT DATA) Tj T*
+(ORTHO CARE INSTITUTE - DISCHARGE SUMMARY) Tj T*
+(Patient Name: Asha Joshi \(Synthetic Demo\) | Age/Sex: 66 / Female | MRN: DEMO-MRN-1004) Tj T*
+(Admission Date: 2026-12-15 | Discharge Date: 2026-12-21) Tj T*
+(Diagnosis: Post Left Total Knee Arthroplasty \(TKA\) for Severe Osteoarthritis) Tj T*
+() Tj T*
+(Hospital Course:) Tj T*
+(Underwent uncomplicated left total knee replacement. Mobilized with walker support on post-op day 2. Surgical wound clean and dry.) Tj T*
+() Tj T*
+(Medications on Discharge:) Tj T*
+(1. Tab Apixaban 2.5 mg - 1 tablet twice daily morning and night for DVT prevention \(1-0-1\)) Tj T*
+(2. Tab Cefuroxime 500 mg - 1 tablet twice daily after food for 5 days \(1-0-1\)) Tj T*
+(3. Tab Paracetamol 650 mg - 1 tablet after lunch if knee pain persists \(Afternoon\)) Tj T*
+(4. Tab Calcium Carbonate + Vitamin D3 500 mg - 1 tablet once daily after lunch \(Afternoon\)) Tj T*
+() Tj T*
+(Diet: High-protein diet \(dal, paneer, eggs/sprouts\) for wound healing; drink 2 liters water daily to prevent constipation.) Tj T*
+(Activity: Walk with walker for 10 minutes three times a day; perform ankle-pump and knee-bending physiotherapy; keep dressing dry.) Tj T*
+(Warning Signs: Calf swelling or tenderness, pus/bleeding from wound, fever above 100.4 F, or sudden chest pain - call doctor immediately.) Tj T*
+(Follow-up: Orthopaedic OPD on 2027-01-02 at 10:00 AM for suture removal.) Tj T*
+() Tj T*
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001789 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1859
+%%EOF

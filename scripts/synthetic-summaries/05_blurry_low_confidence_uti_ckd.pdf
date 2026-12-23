@@ -1,0 +1,40 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1109 >> stream
+BT
+/F1 10 Tf
+40 760 Td
+14 TL
+(SYNTHETIC DEMO RECORD - NO REAL PATIENT DATA) Tj T*
+(LOW-CONFIDENCE OCR DEMO FIXTURE \(SIMULATED FADED / SMUDGED SCAN\)) Tj T*
+(Patient Name: Mohan Pawar \(Synthetic Demo\) | Age/Sex: 74 / Male | MRN: DEMO-MRN-1005) Tj T*
+(Admission Date: 2026-12-18 | Discharge Date: 2026-12-21) Tj T*
+(Diagnosis: Complicated Urinary Tract Infection, Stage 3a Chronic Kidney Disease) Tj T*
+() Tj T*
+(Medications on Discharge:) Tj T*
+(1. Tab Amoxicillin-Clavulanate 625 mg - 1 tablet twice daily for 5 days \(BD\)) Tj T*
+(2. Tab Metf0rmin 500 mg \(unclear smudge on scan - OCR confidence 68.4%\) - 1-0-1) Tj T*
+(3. Syp Ambroxol 5 ml \(faded ink on scan - OCR confidence 74.1%\) - TDS if cough) Tj T*
+() Tj T*
+(Diet: Moderate salt and fluid intake strictly as advised for kidney function. Avoid NSAID painkillers.) Tj T*
+(Activity: Adequate rest; monitor daily urine output.) Tj T*
+(Warning Signs: Reduced urine output, burning fever, chills, or severe drowsiness - call doctor immediately.) Tj T*
+(Follow-up: Nephrology & Medicine OPD after 5 days with serum creatinine report.) Tj T*
+() Tj T*
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001402 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1472
+%%EOF

@@ -1,0 +1,20 @@
+SYNTHETIC DEMO RECORD - NO REAL PATIENT DATA
+SAHYADRI COMMUNITY HEALTH CENTER - DISCHARGE SUMMARY
+Patient Name: Sunita Patwardhan (Synthetic Demo) | Age/Sex: 62 / Female | MRN: DEMO-MRN-1002
+Admission Date: 2026-12-18 | Discharge Date: 2026-12-21
+Diagnosis: Type 2 Diabetes Mellitus with Resolved Hypoglycemia Episode, Diabetic Neuropathy
+
+Hospital Course:
+Admitted after low blood sugar (48 mg/dL) due to skipped dinner. Stabilized with IV dextrose and glucose monitoring. Sulfonylurea dose adjusted by attending physician.
+
+Medications on Discharge:
+1. Tab Metformin 500 mg - 1 tablet twice daily after breakfast and dinner (1-0-1)
+2. Tab Glimepiride 1 mg - 1 tablet once daily before breakfast (Morning)
+3. Cap Pregabalin 75 mg - 1 capsule once daily at bedtime (Night)
+4. Tab Methylcobalamin 1500 mcg - 1 tablet once daily after lunch (Afternoon)
+
+Diet: Eat small regular meals every 3 to 4 hours; never skip meals after taking diabetes tablets. Avoid sweets and sugary juices.
+Activity: Daily 20-minute morning walk wearing cushioned footwear; check feet daily for cuts or blisters.
+Warning Signs: Sweating, trembling, confusion, blood sugar below 70 mg/dL, or blood sugar above 300 mg/dL - call doctor immediately.
+Follow-up: Diabetes Clinic on 2026-12-29 at 11:00 AM with fasting blood sugar report.
+

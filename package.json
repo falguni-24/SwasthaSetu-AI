@@ -1,0 +1,25 @@
+{
+  "name": "dischargesathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered post-hospital discharge recovery assistant in Marathi, Hindi, and English on AWS",
+  "workspaces": [
+    "infra",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --workspace=backend run build && npm --workspace=infra run build && npm --workspace=frontend run build",
+    "test": "npm --workspace=backend run test && npm --workspace=infra run test && npm --workspace=frontend run test",
+    "synth": "npm --workspace=infra run synth",
+    "deploy": "node scripts/deploy.mjs",
+    "destroy": "node scripts/destroy.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

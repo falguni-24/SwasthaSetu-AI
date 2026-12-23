@@ -1,0 +1,20 @@
+SYNTHETIC DEMO RECORD - NO REAL PATIENT DATA
+ORTHO CARE INSTITUTE - DISCHARGE SUMMARY
+Patient Name: Asha Joshi (Synthetic Demo) | Age/Sex: 66 / Female | MRN: DEMO-MRN-1004
+Admission Date: 2026-12-15 | Discharge Date: 2026-12-21
+Diagnosis: Post Left Total Knee Arthroplasty (TKA) for Severe Osteoarthritis
+
+Hospital Course:
+Underwent uncomplicated left total knee replacement. Mobilized with walker support on post-op day 2. Surgical wound clean and dry.
+
+Medications on Discharge:
+1. Tab Apixaban 2.5 mg - 1 tablet twice daily morning and night for DVT prevention (1-0-1)
+2. Tab Cefuroxime 500 mg - 1 tablet twice daily after food for 5 days (1-0-1)
+3. Tab Paracetamol 650 mg - 1 tablet after lunch if knee pain persists (Afternoon)
+4. Tab Calcium Carbonate + Vitamin D3 500 mg - 1 tablet once daily after lunch (Afternoon)
+
+Diet: High-protein diet (dal, paneer, eggs/sprouts) for wound healing; drink 2 liters water daily to prevent constipation.
+Activity: Walk with walker for 10 minutes three times a day; perform ankle-pump and knee-bending physiotherapy; keep dressing dry.
+Warning Signs: Calf swelling or tenderness, pus/bleeding from wound, fever above 100.4 F, or sudden chest pain - call doctor immediately.
+Follow-up: Orthopaedic OPD on 2027-01-02 at 10:00 AM for suture removal.
+
